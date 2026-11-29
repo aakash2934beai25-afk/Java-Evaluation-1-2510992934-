@@ -1,0 +1,64 @@
+JAVA-P023 - DIGITAL WARRANTY CLAIM TRACKER
+MODULAR CONSOLE PROJECT WITH USER PROFILE
+
+1. OBJECTIVE
+   Store purchased products and invoice details, validate warranty claims,
+   follow claim status stages, maintain service / replacement records,
+   generate reports, and save details of the person using the program.
+
+2. TECHNOLOGIES
+   Java 17; Eclipse IDE; JDBC and embedded HSQLDB; command-line console.
+   No Swing, JavaFX, web server, or colored interface.
+
+3. JAVA CONCEPTS USED
+   OOP: classes for Product, WarrantyClaim, ServiceAction, Replacement and UserProfile.
+   ArrayList: data returned from repositories and report processing.
+   HashMap: ReportService associates claims with products.
+   String handling: input cleaning, email/phone validation, invoice normalization.
+   JDBC: Connection, PreparedStatement, ResultSet, INSERT/UPDATE/SELECT queries.
+   Stream API: reporting over products, claims and services.
+
+4. PROGRAM DESIGN / SEPARATE CLASSES
+   Main -> DatabaseManager -> ConsoleMenu
+   ConsoleMenu -> WarrantyService, ClaimService, ReportService, UserProfileService
+   Services -> repositories -> embedded JDBC database
+   UserProfile model, repository and service are each in different files.
+
+5. DATABASE TABLES
+   products(product_id, product_name, invoice_no, purchase_date, warranty_months)
+   claims(claim_id, product_id, claim_date, issue_text, status, resolution)
+   service_actions(action_id, claim_id, action_date, details)
+   replacements(replacement_id, claim_id, replacement_date, item_name, notes)
+   user_profiles(profile_id, full_name, email, phone, city)
+
+6. MAIN FUNCTIONS
+   A. Register purchases and enforce unique invoices.
+   B. Validate claims against purchase dates and warranty limits.
+   C. Track Submitted, Under Review, Approved, Rejected and Resolved.
+   D. Record repairs, replacements, resolutions and rejections.
+   E. Report expired warranties, pending claims and services by product.
+   F. Save / update / view one local profile: name, email, phone, city.
+
+7. USER PROFILE FEATURE
+   Select option 14 to enter user details, then option 15 to view them.
+   Revisit option 14 to edit details (blank answer keeps an existing value).
+   All details persist after closing and restarting the program in data/.
+   Registration is local; this does NOT provide password-based authentication.
+
+8. VALIDATION
+   Reject invalid invoices, purchase / claim dates, expired claims,
+   illegal status changes, and incorrect user profile email / phone formats.
+
+9. TESTING
+   Standalone automated checks cover business rules, reports-related data,
+   user profile creation, updates, input validation and persistence.
+   Test results are recorded in output/automated_test_results.txt.
+   Real terminal output is recorded in output/actual_terminal_output.txt.
+
+10. RUNNING
+    Import as an Existing Eclipse Project. Open src/com/warrantytracker/Main.java,
+    then Run As > Java Application. The JDBC JAR is already configured.
+
+11. CONCLUSION
+    A simple, modular Java project demonstrates full warranty tracking and
+    saved user details without any graphical interface or external server.

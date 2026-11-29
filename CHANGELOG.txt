@@ -1,0 +1,12 @@
+VERSION A - JDBC CONSOLE + PRESS ENTER PAUSE
+
+Changed files:
+- ConsoleMenu.java: waits for Enter after each action or error.
+- InputUtil.java: adds waitForEnter() method using existing Scanner.
+- README.txt: updated import and usage instructions.
+- .project: new Eclipse name to avoid conflicts with older Version A.
+
+Unchanged: Main.java; all 5 database tables, JDBC driver, model, repository,
+service and user-profile classes; original business rules and reports.
+
+Run src/com/warrantytracker/Main.java in Eclipse.

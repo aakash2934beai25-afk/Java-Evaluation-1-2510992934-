@@ -1,0 +1,28 @@
+VERSION A - DIGITAL WARRANTY CLAIM TRACKER (WITH JDBC)
+
+HOW TO RUN
+1. Extract the ZIP.
+2. In Eclipse, choose File > Import > General > Existing Projects into Workspace.
+3. Choose Select root directory and browse to:
+   JAVA_P023_Version_A_JDBC_Press_Enter
+4. Click Finish.
+5. Expand src > com.warrantytracker > Main.java.
+6. Right-click Main.java > Run As > Java Application.
+7. Type a menu number and press Enter.
+8. Read the output. Press Enter again when asked to return to the main menu.
+9. Type 0 at the main menu to exit immediately.
+
+THIS VERSION STILL HAS JDBC AND THE USER PROFILE FEATURE
+- 20 separate Java source classes
+- HSQLDB database driver in lib/hsqldb.jar
+- Product, claim, service, replacement and user-profile functionality
+- Data stored locally in the data folder across restarts
+
+WHAT CHANGED
+- ConsoleMenu.java now pauses after each menu operation.
+- InputUtil.java includes waitForEnter() using the same Scanner.
+- No other features were removed or redesigned.
+
+YOUR PREVIOUS SAVED DATABASE
+Close Java programs before copying your earlier Version A project's
+entire 'data' folder into the extracted new Eclipse project folder.

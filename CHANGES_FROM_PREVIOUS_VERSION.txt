@@ -1,0 +1,17 @@
+WHAT WAS ADDED IN THIS VERSION
+==============================
+1) UserProfile.java: stores the current user's name, email, phone and city.
+2) UserProfileRepository.java: database code for saving and reading the user.
+3) UserProfileService.java: validates and updates user details.
+4) DatabaseManager.java: creates a fifth table called user_profiles.
+5) ConsoleMenu.java: adds choices 14 (save/edit) and 15 (view).
+6) Main.java: connects the new user-profile classes.
+7) Tests and example terminal output include profile save/update/restart.
+
+All original warranty tracking features and separated Java classes remain.
+There is NO GUI, NO Launcher.java, and NO colored terminal output.
+
+To keep data from the old version, close both Java applications, copy the
+entire 'data' directory from the old project's folder into this updated
+project's folder, then run Main.java. The app upgrades the old database
+without clearing product and claim records.
